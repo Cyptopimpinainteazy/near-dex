@@ -37,9 +37,9 @@
     "parcel-bundler": "^1.12.4"
   },
   "dependencies": {
-    "datatables.net": "^1.10.20",
+    "datatables.net": "^1.13.11",
     "datatables.net-autofill": "^2.3.4",
-    "datatables.net-bs4": "^1.10.20",
+    "datatables.net-bs4": "^1.13.11",
     "datatables.net-buttons": "^1.6.1",
     "datatables.net-responsive": "^2.2.3",
     "nearlib": "^0.21.0",
